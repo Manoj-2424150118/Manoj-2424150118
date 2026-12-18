@@ -39,7 +39,7 @@
 
 ## About
 
-MCA graduate from Manipal University Jaipur (2024–2026, CGPA 7.60) with a BCA in Cloud Technology & Information Security from Vivekananda Global University. I build secure software and defensive tooling — from a live multi-tool cyber defense platform to generative honey-token deception systems — and my research sits in applied cryptography, where my paper on a KMAC-based deterministic random bit generator was presented at ICDSA 2026 and is currently under review. Currently an AI Fellow at Handshake AI; previously a Cyber Security Intern at Plasmid Innovation. Based in Jaipur, India, and open to cybersecurity and software roles across India.
+MCA graduate from Manipal University Jaipur (2024–2026, CGPA 7.60) with a BCA in Cloud Technology & Information Security from Vivekananda Global University. I build secure software and defensive tooling — from a live multi-tool cyber defense platform to generative honey-token deception systems — and my research sits in applied cryptography, where my paper on a KMAC-based deterministic random bit generator was presented at ICDSA 2026 and is Chapter 10 of Springer LNNS Vol. 2380 (in production). Currently an AI Fellow at Handshake AI; previously a Cyber Security Intern at Plasmid Innovation. Based in Jaipur, India, and open to cybersecurity and software roles across India.
 
 ---
 
@@ -84,7 +84,7 @@ MCA graduate from Manipal University Jaipur (2024–2026, CGPA 7.60) with a BCA 
 ## Current Focus & Research
 
 - **Threat deception architectures** — extending **Deceptive-Net**, my capstone: a WGAN-GP framework that generates honey tokens, now with planted canary credentials (AWS keys, GitHub PATs, API keys, database DSNs) tracked through a SHA-256 fingerprint-only registry, so a leaked decoy identifies its source without ever storing the raw secret.
-- **Applied cryptography** — the Secure Password Generator / KMAC-based DRBG work: deterministic random bit generation built on KMAC, presented at **ICDSA 2026** and currently **under review**.
+- **Applied cryptography** — the Secure Password Generator / KMAC-based DRBG work: deterministic random bit generation built on KMAC, presented at **ICDSA 2026** and published as **Chapter 10, Springer LNNS Vol. 2380 (in production)**.
 - **Aegis Cyber Defense Platform** — a live personal cyber defense platform with 10 working security tools (link, email and message analysis, file scanning, password lab, encrypted vault, website audit and more), running on Render.
 
 ## Certifications
