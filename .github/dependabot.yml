@@ -1,0 +1,9 @@
+version: 2
+updates:
+  # Supply chain: keep the GitHub Actions used by the README Cards
+  # workflow (actions/checkout, actions/setup-python) current.
+  # Dependabot opens PRs; the cards workflow verifies them.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
