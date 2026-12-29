@@ -10,6 +10,14 @@ on:
   push:
     paths:
       - "scripts/**"
+      - ".github/workflows/cards.yml"
+  # Verify Dependabot action bumps (checkout/setup-python) before merge:
+  # without this, those PRs get no checks at all. The commit step below
+  # is skipped on pull_request, so a PR run only renders, never pushes.
+  pull_request:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/cards.yml"
 
 permissions:
   contents: write
@@ -25,6 +33,7 @@ jobs:
       - name: Fetch contributions and render cards
         run: python scripts/render_readme_cards.py --fetch
       - name: Commit if changed
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
